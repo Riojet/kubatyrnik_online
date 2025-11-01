@@ -1,0 +1,147 @@
+ body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #e0f7fa, #ffffff);
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      background: #ffffff;
+      border-radius: 15px;
+      padding: 30px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    h1, h2, h3 {
+      color: #00796b;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 30px;
+    }
+
+    .info {
+      background: #b2dfdb;
+      padding: 15px 20px;
+      border-radius: 12px;
+      margin-bottom: 25px;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .info b { color: #004d40; }
+
+    /* Блок калькулятора */
+    .group {
+      border: 1px solid #b2dfdb;
+      background: #e0f2f1;
+      padding: 20px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      transition: 0.3s all;
+    }
+
+    .group:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+
+    label {
+      font-weight: 500;
+      display: block;
+      margin-top: 10px;
+      margin-bottom: 5px;
+    }
+
+    input[type="number"], input[type="text"] {
+      width: 90%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #b2dfdb;
+      font-size: 15px;
+      outline: none;
+      transition: 0.3s all;
+    }
+
+    input[type="number"]:focus, input[type="text"]:focus {
+      border-color: #00796b;
+      box-shadow: 0 0 5px #00796b33;
+    }
+
+    button {
+      padding: 10px 18px;
+      margin-top: 10px;
+      border: none;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s all;
+      background: #00796b;
+      color: #fff;
+    }
+
+    button:hover { background: #004d40; }
+
+    #calculate { background: #004d40; margin-left: 10px; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+      font-size: 14px;
+    }
+
+    th, td {
+      border: 1px solid #b2dfdb;
+      padding: 8px;
+      text-align: center;
+    }
+
+    th { background: #00796b; color: #fff; }
+
+    h2 { text-align: center; color: #00796b; margin-top: 30px; }
+
+    .remove { background: #e57373; margin-top: 15px; }
+    .remove:hover { background: #c62828; }
+
+    /* Блог */
+    .blog {
+      margin-top: 40px;
+    }
+
+    .blog h2 { text-align: left; margin-bottom: 20px; }
+
+    .article {
+      border-left: 5px solid #00796b;
+      background: #e0f2f1;
+      padding: 15px 20px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      transition: 0.3s all;
+    }
+
+    .article:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+
+    .article a { color: #004d40; font-weight: bold; text-decoration: none; }
+    .article a:hover { text-decoration: underline; }
+
+    /* Зовнішні ресурси / беклінки */
+    .external-links {
+      background: #b2dfdb;
+      padding: 15px 20px;
+      border-radius: 10px;
+      margin-top: 30px;
+    }
+
+    .external-links h3 { margin-top: 0; }
+    .external-links a { color: #004d40; text-decoration: none; font-weight: bold; }
+    .external-links a:hover { text-decoration: underline; }
+
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 13px;
+      color: #004d40;
+    }
